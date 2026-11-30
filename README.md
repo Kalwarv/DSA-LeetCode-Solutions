@@ -46,6 +46,7 @@ My solutions to LeetCode problems using Python.
 | [0202-happy-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0876-middle-of-the-linked-list](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -104,6 +105,7 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0876-middle-of-the-linked-list](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
