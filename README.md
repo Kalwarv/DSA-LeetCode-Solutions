@@ -45,6 +45,7 @@ My solutions to LeetCode problems using Python.
 | [0141-linked-list-cycle](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0881-boats-to-save-people](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -72,6 +73,7 @@ My solutions to LeetCode problems using Python.
 | ------- |
 | [0043-multiply-strings](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -112,4 +114,8 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
