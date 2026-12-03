@@ -22,6 +22,7 @@ My solutions to LeetCode problems using Python.
 | [0881-boats-to-save-people](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0989-add-to-array-form-of-integer) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Matrix
 |  |
 | ------- |
@@ -87,6 +88,7 @@ My solutions to LeetCode problems using Python.
 | [0067-add-binary](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Hash Table
 |  |
 | ------- |
