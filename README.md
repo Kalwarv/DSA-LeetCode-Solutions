@@ -82,6 +82,7 @@ My solutions to LeetCode problems using Python.
 | [0344-reverse-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0443-string-compression) |
+| [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -128,4 +129,20 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+## Z Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
