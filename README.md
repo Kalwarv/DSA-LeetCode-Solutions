@@ -63,6 +63,7 @@ My solutions to LeetCode problems using Python.
 | [0018-4sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0881-boats-to-save-people](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
@@ -82,6 +83,7 @@ My solutions to LeetCode problems using Python.
 | [0043-multiply-strings](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0242-valid-anagram](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0443-string-compression) |
@@ -99,6 +101,7 @@ My solutions to LeetCode problems using Python.
 | [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Binary Search
