@@ -10,6 +10,7 @@ My solutions to LeetCode problems using Python.
 | [0015-3sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -60,6 +61,7 @@ My solutions to LeetCode problems using Python.
 | [0015-3sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -78,6 +80,7 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
@@ -93,6 +96,7 @@ My solutions to LeetCode problems using Python.
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
