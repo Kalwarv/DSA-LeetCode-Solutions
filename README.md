@@ -12,6 +12,7 @@ My solutions to LeetCode problems using Python.
 | [0018-4sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -45,6 +46,7 @@ My solutions to LeetCode problems using Python.
 | [0015-3sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -64,6 +66,7 @@ My solutions to LeetCode problems using Python.
 | [0016-3sum-closest](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -155,4 +158,12 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
