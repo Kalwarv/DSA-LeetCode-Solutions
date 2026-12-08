@@ -39,6 +39,7 @@ My solutions to LeetCode problems using Python.
 | [0067-add-binary](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0289-game-of-life) |
 | [0498-diagonal-traverse](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0498-diagonal-traverse) |
+| [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 ## Two Pointers
 |  |
@@ -56,6 +57,7 @@ My solutions to LeetCode problems using Python.
 | [0344-reverse-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0443-string-compression) |
+| [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -94,6 +96,7 @@ My solutions to LeetCode problems using Python.
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [2938-separate-black-and-white-balls](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2938-separate-black-and-white-balls) |
 ## Bit Manipulation
 |  |
@@ -169,4 +172,8 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
