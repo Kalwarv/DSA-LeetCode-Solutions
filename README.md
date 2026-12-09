@@ -55,6 +55,7 @@ My solutions to LeetCode problems using Python.
 | [0283-move-zeroes](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
@@ -93,6 +94,7 @@ My solutions to LeetCode problems using Python.
 | [0067-add-binary](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0443-string-compression) |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
