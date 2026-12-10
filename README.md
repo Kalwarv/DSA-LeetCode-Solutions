@@ -26,6 +26,7 @@ My solutions to LeetCode problems using Python.
 | [0977-squares-of-a-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1598-crawler-log-folder](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 ## Matrix
 |  |
 | ------- |
@@ -102,6 +103,7 @@ My solutions to LeetCode problems using Python.
 | [0541-reverse-string-ii](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
+| [1598-crawler-log-folder](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2938-separate-black-and-white-balls](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2938-separate-black-and-white-balls) |
 ## Bit Manipulation
@@ -182,5 +184,6 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
+| [1598-crawler-log-folder](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
