@@ -41,6 +41,7 @@ My solutions to LeetCode problems using Python.
 | [0498-diagonal-traverse](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0498-diagonal-traverse) |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0867-transpose-matrix) |
+| [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -101,6 +102,7 @@ My solutions to LeetCode problems using Python.
 | [0541-reverse-string-ii](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
+| [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2938-separate-black-and-white-balls](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2938-separate-black-and-white-balls) |
 ## Bit Manipulation
 |  |
@@ -180,4 +182,5 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
+| [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
