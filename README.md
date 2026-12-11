@@ -21,6 +21,7 @@ My solutions to LeetCode problems using Python.
 | [0289-game-of-life](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0289-game-of-life) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0498-diagonal-traverse](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0498-diagonal-traverse) |
+| [0643-maximum-average-subarray-i](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -186,4 +187,8 @@ My solutions to LeetCode problems using Python.
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
