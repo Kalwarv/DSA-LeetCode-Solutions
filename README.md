@@ -112,6 +112,7 @@ My solutions to LeetCode problems using Python.
 | [0541-reverse-string-ii](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [0796-rotate-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -176,6 +177,7 @@ My solutions to LeetCode problems using Python.
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0686-repeated-string-match) |
+| [0796-rotate-string](https://github.com/Kalwarv/DSA-LeetCode-Solutions/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
